@@ -41,6 +41,4 @@
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=nitishp54&show_icons=true&hide_border=true)
-
 *Software engineering · ML infrastructure · data platforms*
