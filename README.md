@@ -31,7 +31,7 @@
 | **Agent Trace & Eval** | Trace ingestion, eval suites, pass-rate storage for agent regression | [agent-trace-eval-platform](https://github.com/nitishp54/agent-trace-eval-platform) |
 | **MCP Stats Tools** | FastMCP stats, correlation, t-test tools for agent clients | [mcp-stats-tools-server](https://github.com/nitishp54/mcp-stats-tools-server) |
 
-**MS coursework (2023 to 2024):** [spam classifier](https://github.com/nitishp54/ms-spam-classifier-streamlit) · [Fashion-MNIST CNN](https://github.com/nitishp54/fashion-mnist-cnn-pytorch) · [PDF RAG](https://github.com/nitishp54/langchain-chroma-rag) · [LoRA sentiment](https://github.com/nitishp54/lora-sentiment-peft)
+**MS coursework (2023 to 2025):** [spam classifier](https://github.com/nitishp54/ms-spam-classifier-streamlit) · [Fashion-MNIST CNN](https://github.com/nitishp54/fashion-mnist-cnn-pytorch) · [PDF RAG](https://github.com/nitishp54/langchain-chroma-rag) · [LoRA sentiment](https://github.com/nitishp54/lora-sentiment-peft)
 
 ---
 
